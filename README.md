@@ -1,3 +1,3 @@
 # AdventOfCode
 
-![AoC 2025](2025/2025.png)
+![AoC 2026](2026/2026.png)
